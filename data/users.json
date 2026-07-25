@@ -1,0 +1,46 @@
+[
+  {
+    "id": "5c11a31f-f670-45d0-82f8-9158c71dff3b",
+    "name": "مالك المنصة",
+    "username": "admin",
+    "password": "physics2026",
+    "fullNameArabic": "مالك المنصة",
+    "email": "owner@physics-platform.com",
+    "role": "teacher",
+    "isOwner": true,
+    "status": "approved"
+  },
+  {
+    "id": "882138de-a6d0-4c75-8c47-44c129ad75cb",
+    "name": "محمد احمد",
+    "username": "mo123",
+    "password": "123456789",
+    "fullNameArabic": "محمد احمد علي",
+    "email": "mohamed@example.com",
+    "role": "student",
+    "isOwner": false,
+    "status": "pending"
+  },
+  {
+    "id": "573ffb31-4422-4532-ae6a-6068db5889d9",
+    "name": "محمد",
+    "username": "mo1234",
+    "password": "123456789",
+    "fullNameArabic": "محمد احمد علي",
+    "email": "mo@example.com",
+    "role": "student",
+    "isOwner": false,
+    "status": "approved"
+  },
+  {
+    "id": "1b86bbc5-c5c2-480c-a755-0310e9f6bfe5",
+    "name": "محمد",
+    "username": "ms123",
+    "password": "123456789",
+    "fullNameArabic": "محمد علي احمد",
+    "email": "ms@example.com",
+    "role": "student",
+    "isOwner": false,
+    "status": "rejected"
+  }
+]

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "1",
+    "name": "Mohamed Said",
+    "email": "mohamed@example.com",
+    "role": "admin",
+    "created_at": "2026-07-25"
+  }
+]
